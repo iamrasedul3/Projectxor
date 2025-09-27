@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monetag Ad Test</title>
+</head>
+<body style="display:flex; justify-content:center; align-items:center; height:100vh; background:#f4f4f4;">
+
+  <!-- Button -->
+  <button 
+    onclick="showAd()" 
+    style="padding:15px 30px; font-size:18px; border:none; background:#007bff; color:white; border-radius:8px; cursor:pointer;">
+    Show Ad
+  </button>
+
+  <!-- Monetag SDK -->
+  <script src='//libtl.com/sdk.js' data-zone='9939562' data-sdk='show_9939562'></script>
+
+  <script>
+    function showAd() {
+      if (typeof show_9939562 === "function") {
+        show_9939562();  // Monetag ad call
+      } else {
+        alert("Ad not loaded yet!");
+      }
+    }
+  </script>
+
+</body>
+</html>
